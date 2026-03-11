@@ -17,7 +17,7 @@ spec:
       containers:
       - name: zomato
         # Jenkins will update this version number automatically
-        image: akhilkumar119/zomato:1 
+        image: akhilkumar119/zomato:13
         ports:
         - containerPort: 3000
 
